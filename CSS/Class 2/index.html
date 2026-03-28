@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        .head1 {
+            font-size: 50px;
+            /* color: aqua; */
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+
+        p {
+            font-weight: 900;
+            font-display: swap;
+
+            font-style: italic;
+        }
+
+        ul {
+            list-style: lower-latin;
+        }
+
+        .parent {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .child1 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .child2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pare {
+            display: flex;
+            height: 100vh;
+            border: 2px solid;
+            flex-direction: row;
+            flex-wrap: wrap;
+            /* align-items: flex-end; */
+            /* align-items: center; */
+            /* align-items: end; */
+            /* justify-content: center; */
+            /* justify-content: end; */
+            /* justify-content: flex-start; */
+            /* justify-content: space-around; */
+            justify-content: space-between;
+            /* justify-content: space-evenly; */
+        }
+    </style>
+</head>
+
+<body>
+
+    <ul>
+        <li>Positions</li>
+        <li>Border</li>
+        <li>Background</li>
+        <li>Font</li>
+        <li>Flex / Grid</li>
+        <li>Animation</li>
+        <li>Media Querry</li>
+        <li>Seudu Element</li>
+    </ul>
+
+    <h1 class="head1">Text</h1>
+    <p>Two</p>
+    <div class="parent" style="border: 10px solid; height: 400px;">
+        <div class="child1" style="width: 100%; height: 100%; background-color: aqua; ">
+            <p>
+                hi
+            </p>
+        </div>
+        <div class="child2" style="width: 100%; height: 100%; background-color: red;">
+            <div style="width: 100%;height: 100%; background-color: blue;">
+                <h2>Main heading</h2>
+            </div>
+            <div style="width: 100%;height: 100%; background-color: black;"></div>
+        </div>
+    </div>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <div class="pare">
+        <div class="chil1" style="width: 200px; height:200px; background-color: green;"></div>
+        <div class="chil1" style="width: 200px; height:200px; background-color: yellow;"></div>
+        <div class="chil1" style="width: 200px; height:200px; background-color: orange;"></div>
+        <div class="chil1" style="width: 200px; height:200px; background-color: orangered;"></div>
+        <div class="chil1" style="width: 200px; height:200px; background-color: purple;"></div>
+    </div>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <br><br>
+    <!-- <div class="parent" style="border: 10px solid; height: 400px;">
+        <div class="child1" style="width: 50%; height: 100%; background-color: aqua; float: inline-start;"></div>
+        <div class="child2" style="width: 50%; height: 100%; background-color: red;float: inline-start;"></div>
+    </div> -->
+</body>
+
+</html>

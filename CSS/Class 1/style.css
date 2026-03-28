@@ -1,0 +1,74 @@
+  /* h3 {
+            text-align: center;
+            font-size: 50px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        } */
+  #heading-3 {
+      text-align: center;
+      font-size: 50px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  }
+
+  .heading-3 {
+      text-align: center;
+      font-size: 50px;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      color: #00832D;
+  }
+
+  #uniqeId {
+      font-size: 30px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+
+  .uniqeId {
+      font-size: 30px;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-style: italic;
+      font-weight: 800;
+      font-display: swap;
+  }
+
+  /* span{
+            font-size: 30px;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        } */
+
+
+
+  .one {
+      width: 300px;
+      height: 300px;
+      /* background-color: #00832D; */
+      border-width: 10px;
+      border-style: solid;
+      border-color: #00832D;
+      /* border-radius: 30px; */
+      border-start-start-radius: 30px;
+      /* border-style: dotted; */
+      /* Hex, RGBA */
+      /* background-color: cadetblue; */
+  }
+
+  .parent {
+      width: 49%;
+      height: 500px;
+      border: 6px solid #00832D;
+
+  }
+
+  .child1 {
+      width: 50%;
+      height: 100%;
+      background-color: red;
+      float: inline-start;
+      /* display: inline; */
+  }
+
+  .child2 {
+      width: 50%;
+      height: 100%;
+      background-color: blue;
+      float: inline-end;
+      /* display: inline; */
+  }
